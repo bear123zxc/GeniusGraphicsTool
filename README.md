@@ -2,6 +2,8 @@
 
 Tool cài launcher, mod đồ họa và hỗ trợ sửa lỗi cho người chơi Genius Warriors.
 
+Bản v1.0.4 có nút **PLAY** để mở launcher đã cài. Khi bấm **CÀI LAUNCHER**, tool tự đóng launcher đang chạy trước khi thay file; game cần được thoát trước.
+
 ## Tải tool
 
 Tải **GeniusGraphicsTool.exe** trong [bản phát hành mới nhất](https://github.com/bear123zxc/GeniusGraphicsTool/releases/latest). Từ bản v1.0.2, tool kiểm tra cập nhật mỗi lần mở, tải bản mới và kiểm tra dung lượng cùng SHA-256 trước khi chạy.

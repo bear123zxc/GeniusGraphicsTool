@@ -2,7 +2,7 @@
 
 Tool cài launcher, mod đồ họa và hỗ trợ sửa lỗi cho người chơi Genius Warriors.
 
-Bản v1.0.4 có nút **PLAY** để mở launcher đã cài. Khi bấm **CÀI LAUNCHER**, tool tự đóng launcher đang chạy trước khi thay file; game cần được thoát trước.
+Bản v1.0.5 đóng gói sẵn .NET 8 cho Windows x64. Người chơi tải một EXE và mở trực tiếp. Nếu bản cũ văng trước khi hiện cửa sổ, tải bản mới theo liên kết bên dưới. Máy dùng bản thử MÁY19 cũng cần mở EXE chính thức một lần để nhận các lần cập nhật sau.
 
 ## Tải tool
 
